@@ -1,4 +1,4 @@
-KURS_NARXI = 3_500_000  # so'm
+KURS_NARXI = 350_000  # so'm
 
 oquvchilar = [
     {"ism": "Ali", "ball": 90},
